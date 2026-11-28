@@ -1,17 +1,22 @@
-# Habib's — recriação visual (projeto demonstrativo)
+# Habib's — cardápio demonstrativo
 
-Site estático (HTML, CSS e JavaScript), sem Vite, React ou npm no GitHub Pages.
+Recriação visual e independente de uma experiência de cardápio digital, desenvolvida para praticar interfaces de sites comerciais.
 
-## Publicar no GitHub Pages
-1. Envie o CONTEÚDO deste ZIP para a raiz do repositório `habibs-2`, substituindo arquivos antigos do site.
-2. No GitHub entre em **Settings > Pages > Build and deployment**.
-3. Em **Source**, escolha **GitHub Actions**.
-4. Faça commit dos arquivos. Em **Actions**, aguarde o fluxo `Publicar site no GitHub Pages` finalizar.
-5. Abra https://vinizinkkk-ui.github.io/habibs-2/ e atualize com Ctrl+F5.
+## O que o site apresenta
+- Página inicial com banners e campanhas.
+- Navegação por categorias do cardápio.
+- Exibição de produtos com imagens e informações.
+- Campo de pesquisa para localizar itens.
+- Elementos de interface para conta e carrinho.
+- Layout adaptado para diferentes tamanhos de tela.
 
-**Importante:** `index.html`, `style.css`, `script.js` e pasta `assets` devem estar todos na RAIZ do repositório, não dentro de uma pasta extra.
+## Tecnologias
+- HTML
+- CSS
+- JavaScript
 
-## Testar localmente
-Dê dois cliques em `index.html` ou use a extensão Live Server do VS Code.
+## Como visualizar
+Abra `index.html` em um navegador moderno. Os arquivos da pasta `assets` devem permanecer no mesmo local para que imagens e logotipo sejam carregados.
 
-Recriação visual não oficial para estudo. As imagens são recortes de capturas de tela fornecidas pelo usuário.
+## Observação
+Projeto demonstrativo e independente, sem vínculo oficial com a marca Habib's. Não processa pedidos nem pagamentos reais.
